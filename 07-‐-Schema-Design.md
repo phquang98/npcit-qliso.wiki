@@ -73,7 +73,7 @@ VALUES
 
 </details>
 
-### ThoiGianThucHien v2
+### ThoiGianThucHien
 
 <details>
 <summary>Table</summary>
