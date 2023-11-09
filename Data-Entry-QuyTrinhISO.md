@@ -1,7 +1,5 @@
 # Nhập liệu data
 
-- tạo ban ISO
-
 ## Bảng tra cứu
 
 - [Admin_ISO].[dbo].[DM_USER]
