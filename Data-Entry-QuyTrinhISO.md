@@ -95,31 +95,40 @@ INSERT INTO [Business_ISO].[dbo].[QuyTrinh_ISO]
 ,[VanBanBanHanh]
 )
 VALUES
-(1, N'Quy định quản lý tài sản thông tin', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, N'2023-05-08', 11, NULL, 1331, NULL, N'2023-03-27', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'211/QĐ-NPCIT ngày 27/3/2023'),
+(1, N'Quy định quản lý tài sản thông tin', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-27', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'211/QĐ-NPCIT ngày 27/3/2023'),
 
-(2, N'Quy trình xác định bối cảnh và đánh giá rủi ro', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, N'2023-05-08', 11, NULL, 1331, NULL, N'2023-03-27', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'210/QĐ-NPCIT ngày 27/3/2023'),
+(2, N'Quy trình xác định bối cảnh và đánh giá rủi ro', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-27', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'210/QĐ-NPCIT ngày 27/3/2023'),
 
-(3, N'Quy trình xây dựng chính sách và mục tiêu chất lượng', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, N'2023-05-08', 11, NULL, 1331, NULL, N'2023-05-08', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'397/QĐ-NPCIT ngày 8/5/2023'),
+(3, N'Quy trình xây dựng chính sách và mục tiêu chất lượng', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2023-05-08', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'397/QĐ-NPCIT ngày 8/5/2023'),
 
-(4, N'Quy trình đánh giá nội bộ ANTT, CL, 5S', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, N'2023-05-08', 11, NULL, 1331, NULL, N'2023-05-08', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'99/QĐ-NPCIT ngày 05/03/2018'),
+(4, N'Quy trình đánh giá nội bộ ANTT, CL, 5S', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2018-03-05', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'99/QĐ-NPCIT ngày 05/03/2018'),
 
-(5, N'Quy trình kiểm soát sự không phù hợp và khắc phục', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, N'2023-05-08', 11, NULL, 1331, NULL, N'2023-05-08', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'98/QĐ-NPCIT ngày 05/03/2018'),
+(5, N'Quy trình kiểm soát sự không phù hợp và khắc phục', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2018-03-05', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'98/QĐ-NPCIT ngày 05/03/2018'),
 
-(6, N'Quy trình họp xem xét của lãnh đạo về hệ thống an ninh thông tin, chất lượng, 5S', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, N'2023-05-08', 11, NULL, 1331, NULL, N'2023-05-08', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'97/QĐ-NPCIT ngày 05/03/2018'),
+(6, N'Quy trình họp xem xét của lãnh đạo về hệ thống an ninh thông tin, chất lượng, 5S', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2018-03-05', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'97/QĐ-NPCIT ngày 05/03/2018'),
 
-(7, N'Sổ tay chất lượng', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, N'2023-05-08', 11, NULL, 1331, NULL, N'2023-05-18', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'429/QĐ-NPCIT ngày 18/5/2023')
+(7, N'Sổ tay chất lượng', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2023-05-18', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'429/QĐ-NPCIT ngày 18/5/2023'),
+
+(8, N'Hướng dẫn trình tự,thủ tục thực hiện các dự án đầu tư trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1041, NULL, 1, NULL, 4, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-24', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'93/QĐ-NPCIT ngày 24/2/2023'),
+
+(9, N'Hướng dẫn trình tự thực hiện công tác khảo sát, tư vấn thiết kế dự án trong phòng Tích hợp hệ thống và tự động hóa', N'NoiDung', 1044, NULL, 1, NULL, 4, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-22', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'87/QĐ-NPCIT ngày 22/02/2023'),
+
+(10, N'Quy định chi tiêu nội bộ trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1015, NULL, 1, NULL, 5, 1255, NULL, 11, NULL, 1331, NULL, N'2022-08-12', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'352/QĐ-NPCIT ngày 12/8/2022'),
+
+
+
+-- mau
+([Ma_QuyTrinh], N'ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd', N'NoiDung', [DonViBanHanh], [NgayHetHieuLuc], 1, NULL, [LinhVuc], 1255, [NgayTao], 11, [NgayPheDuyet], 1331, [NgayHieuLuc], [NgayBanHanh], N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'VanBanBanHanh'),
+
 
 
 ```
 
 </details>
-
-Sketch
-
-- `(10, N'Ten_QuyTrinh', N'NoiDung', 99, N'NgayHetHieuLuc', 1, N'TCVN_ApDung', 1, 1255, N'NgayTao', 11, N'NgayPheDuyet', NULL, N'NgayHieuLuc', N'NgayBanHanh', N'DonViGopY'
-, NULL, NULL, NULL, 7, NULL, NULL, N'NgayTrinhDuyet', 0, NULL, NULL, N'VanBanBanHanh'),`
-- `(1, N'dsa', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, N'2023-05-08', 11, NULL, NULL, NULL, N'', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
-, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'VanBanBanHanh'),`
 
 ## Queries for KyMaHieu
 
@@ -207,7 +216,7 @@ SELECT TOP (1000) a.[Id]
 </details>
 
 <details>
-<summary>Query</summary>
+<summary>Create KyMaHieu Query (dups fixed)</summary>
 
 ```sql
 USE [Business_ISO]
@@ -256,13 +265,53 @@ VALUES
 (N'NPCIT.QLDV/QT.', 2, N'05', N'NPCIT.QLDV/QT.05', 3, 1255, N'Quy trình triển khai dịch vụ phần mềm trong Công ty Công nghệ thông tin Điện lực miền Bắc', 1047, N'2023-11-01', 1),
 (N'NPCIT.QLDV/QT.', 2, N'06', N'NPCIT.QLDV/QT.06', 3, 1255, N'MucDichSuDung', 1047, N'2023-11-01', 1),
 (N'NPCIT.QLDV/QT.', 2, N'09', N'NPCIT.QLDV/QT.09', 3, 1255, N'Quy trình vận hành phối hợp đấu nối đường truyền hệ thống thanh toán tiền điện', 1047, N'2023-11-01', 1),
--- 1 dong nhap sai dang cho phan hoi
+-- dong duoi da sua theo feedback 20231109 Huyen
+(N'NPCIT.QLDV/QT.', 2, N'13', N'NPCIT.QLDV/QT.13', 3, 1255, N'Quy trình thực hiện công tác hỗ trợ trực tiếp và bảo trì trong hợp đồng cung cấp dịch vụ CNTT ký với các đơn vị thành viên EVNNPC trong Công ty Công nghệ thông tin Điện lực miền Bắc', 1047, N'2023-11-01', 1),
 --
 (N'NPCIT.CNPM/QT.', 2, N'01', N'NPCIT.CNPM/QT.01', 3, 1255, N'Quy trình kiểm thử tính năng phần mềm của phòng CNPM trong Công ty CNTT Điện lực miền Bắc', 1048, N'2023-11-01', 1),
 (N'NPCIT.CNPM/QT.', 2, N'02', N'NPCIT.CNPM/QT.02', 3, 1255, N'Quy trình phát triển bản vá lỗi phần mềm của phòng CNPM trong Công ty CNTT Điện lực miền Bắc', 1048, N'2023-11-01', 1),
 (N'NPCIT.CNPM/QT.', 2, N'03', N'NPCIT.CNPM/QT.03', 3, 1255, N'Quy trình tiếp nhận và quản lý mã nguồn phần mềm của phòng CNPM trong Công ty CNTT Điện lực miền Bắc', 1048, N'2023-11-01', 1),
+-- 
+-- VHPM
+(N'NPCIT.VHPM/QyĐ.', 1, N'01', N'NPCIT.VHPM/QyĐ.01', 3, 1255, N'Quy định quản lý, giám sát vận hành các phần mềm', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/QT.', 2, N'02', N'NPCIT.VHPM/QT.02', 3, 1255, N'Quy trình sao lưu, phục hồi dữ liệu', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'01', N'NPCIT.VHPM/HD.01', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm Web xác nhận sản lượng và tính giá trị thanh toán phục vụ TTĐ', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'02', N'NPCIT.VHPM/HD.02', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm Quản lý Máy biến áp của EVNNPC trong Công ty Công nghệ thông tin Điện lực miền Bắc', 1046, N'2023-11-01', 1),
+-- khong co 03
+(N'NPCIT.VHPM/HD.', 3, N'04', N'NPCIT.VHPM/HD.04', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm VEEAM BACKUP', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'05', N'NPCIT.VHPM/HD.05', 3, 1255, N'Hướng dẫnthực hiện vận hành CSDL DBTG SCADA', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'06', N'NPCIT.VHPM/HD.06', 3, 1255, N'Hướng dãn thực hiện vận hành phần mềm IMIS 2', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'07', N'NPCIT.VHPM/HD.07', 3, 1255, N'Hướng dẫn thực hiện vận hành CSDL DBTG BI', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'08', N'NPCIT.VHPM/HD.08', 3, 1255, N'Hướng dẫn Vận hành DBTG DODEM', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'09', N'NPCIT.VHPM/HD.09', 3, 1255, N'Hướng dẫn thực hiện vận hành CSDL DBTG KPI', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'10', N'NPCIT.VHPM/HD.10', 3, 1255, N'Hướng dẫn thực hiện vận hành CSDL DBTG CMIS3-DR', 1046, N'2023-11-01', 1),
 --
--- VHPM de lam cuoi
+(N'NPCIT.VHPM/HD.', 3, N'11', N'NPCIT.VHPM/HD.11', 3, 1255, N'Hướng dẫn thực hiện vận hành CSDL CMIS3-DBTG CSKH', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'12', N'NPCIT.VHPM/HD.12', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm CMIS', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'13', N'NPCIT.VHPM/HD.13', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm DOFFICE, LICHTUAN', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'14', N'NPCIT.VHPM/HD.14', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm ECP', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'15', N'NPCIT.VHPM/HD.15', 3, 1255, N' Hướng dẫn thực hiện vận hành phần mềm ELNVOICE  trong Công ty CNTT Điện lực miền Bắc', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'16', N'NPCIT.VHPM/HD.16', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm ERP trong công ty CNTT Điện lực miền Bắc', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'17', N'NPCIT.VHPM/HD.17', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm EVNCA trong Công ty CNTT Điện lực miền Bắc', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'18', N'NPCIT.VHPM/HD.18', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm GCS-UDHTNPC  trong Công ty CNTT Điện lực miền Bắc', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'19', N'NPCIT.VHPM/HD.19', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm HRMS', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'20', N'NPCIT.VHPM/HD.20', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm KHONO', 1046, N'2023-11-01', 1),
+--
+(N'NPCIT.VHPM/HD.', 3, N'21', N'NPCIT.VHPM/HD.21', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm KPI', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'22', N'NPCIT.VHPM/HD.22', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm MDMS', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'23', N'NPCIT.VHPM/HD.23', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm OMS', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'24', N'NPCIT.VHPM/HD.24', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm OTP', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'25', N'NPCIT.VHPM/HD.25', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm PMIS', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'26', N'NPCIT.VHPM/HD.26', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm PORTAL-INTERNET', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'27', N'NPCIT.VHPM/HD.27', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm SHQT', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'28', N'NPCIT.VHPM/HD.28', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm SLEARNING', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'29', N'NPCIT.VHPM/HD.29', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm SMARTEVN', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'30', N'NPCIT.VHPM/HD.30', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm TRACNGHIEM-NANGBAC', 1046, N'2023-11-01', 1),
+--
+(N'NPCIT.VHPM/HD.', 3, N'31', N'NPCIT.VHPM/HD.31', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm TTNB', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'32', N'NPCIT.VHPM/HD.32', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm TTHT', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'33', N'NPCIT.VHPM/HD.33', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm UDHT-KTGS', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'34', N'NPCIT.VHPM/HD.34', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm VHDN', 1046, N'2023-11-01', 1),
 --
 (N'NPCIT.VHHT/QyĐ.', 1, N'01', N'NPCIT.VHHT/QyĐ.01', 3, 1255, N'Quy định trực vận hành hạ tầng kỹ thuật VT&CNTT', 1045, N'2023-11-01', 1),
 (N'NPCIT.VHHT/QyĐ.', 1, N'02', N'NPCIT.VHHT/QyĐ.02', 3, 1255, N'Quy định bảo trì hạ tầng kỹ thuật viễn thông và công nghệ thông tin', 1045, N'2023-11-01', 1),
@@ -282,8 +331,9 @@ VALUES
 (N'NPCIT.ATTT/QyĐ.', 1, N'01', N'NPCIT.ATTT/QyĐ.01', 3, 1255, N'Quy định tổ chức an ninh nội bộ', 1042, N'2023-11-01', 1),
 (N'NPCIT.ATTT/QT.', 2, N'01', N'NPCIT.ATTT/QT.01', 3, 1255, N'Quy trình vận hành hệ thống tài khoản đặc quyền', 1042, N'2023-11-01', 1),
 (N'NPCIT.ATTT/QT.', 2, N'02', N'NPCIT.ATTT/QT.02', 3, 1255, N'Quy trình phối hợp khắc phục lỗ hổng bảo mật', 1042, N'2023-11-01', 1),
-(N'NPCIT.ATTT/QT.', 2, N'03', N'NPCIT.ATTT/QT.03', 3, 1255, N'Quy trình phối hợp giám sát an toàn thông tin trong NPCIT', 1042, N'2023-11-01', 1)
--- 1 dong nhap sai dang cho phan hoi ??
+(N'NPCIT.ATTT/QT.', 2, N'03', N'NPCIT.ATTT/QT.03', 3, 1255, N'Quy trình phối hợp giám sát an toàn thông tin trong NPCIT', 1042, N'2023-11-01', 1),
+-- dong duoi da sua theo feedback 20231109 Huyen
+(N'NPCIT.ATTT/QT.', 2, N'04', N'NPCIT.ATTT/QT.04', 3, 1255, N'Quy trình phối hợp Xử lý an toàn thông tin trong NPCIT', 1042, N'2023-11-01', 1)
 ```
 
 </details>
