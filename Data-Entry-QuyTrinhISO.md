@@ -263,7 +263,7 @@ VALUES
 (N'NPCIT.QLDV/QT.', 2, N'03', N'NPCIT.QLDV/QT.03', 3, 1255, N'Quy trình quản lý tri thức dịch vụ CNTT trong công ty CNTT Điện lực miền Bắc', 1047, N'2023-11-01', 1),
 (N'NPCIT.QLDV/QT.', 2, N'04', N'NPCIT.QLDV/QT.04', 3, 1255, N'Quy trình quản lý sự cố dịch vụ CNTT', 1047, N'2023-11-01', 1),
 (N'NPCIT.QLDV/QT.', 2, N'05', N'NPCIT.QLDV/QT.05', 3, 1255, N'Quy trình triển khai dịch vụ phần mềm trong Công ty Công nghệ thông tin Điện lực miền Bắc', 1047, N'2023-11-01', 1),
-(N'NPCIT.QLDV/QT.', 2, N'06', N'NPCIT.QLDV/QT.06', 3, 1255, N'MucDichSuDung', 1047, N'2023-11-01', 1),
+(N'NPCIT.QLDV/QT.', 2, N'06', N'NPCIT.QLDV/QT.06', 3, 1255, N'Quy trình quản lý thay đổi dịch vụ CNTT', 1047, N'2023-11-01', 1),
 (N'NPCIT.QLDV/QT.', 2, N'09', N'NPCIT.QLDV/QT.09', 3, 1255, N'Quy trình vận hành phối hợp đấu nối đường truyền hệ thống thanh toán tiền điện', 1047, N'2023-11-01', 1),
 -- dong duoi da sua theo feedback 20231109 Huyen
 (N'NPCIT.QLDV/QT.', 2, N'13', N'NPCIT.QLDV/QT.13', 3, 1255, N'Quy trình thực hiện công tác hỗ trợ trực tiếp và bảo trì trong hợp đồng cung cấp dịch vụ CNTT ký với các đơn vị thành viên EVNNPC trong Công ty Công nghệ thông tin Điện lực miền Bắc', 1047, N'2023-11-01', 1),
@@ -279,7 +279,7 @@ VALUES
 (N'NPCIT.VHPM/HD.', 3, N'02', N'NPCIT.VHPM/HD.02', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm Quản lý Máy biến áp của EVNNPC trong Công ty Công nghệ thông tin Điện lực miền Bắc', 1046, N'2023-11-01', 1),
 -- khong co 03
 (N'NPCIT.VHPM/HD.', 3, N'04', N'NPCIT.VHPM/HD.04', 3, 1255, N'Hướng dẫn thực hiện vận hành phần mềm VEEAM BACKUP', 1046, N'2023-11-01', 1),
-(N'NPCIT.VHPM/HD.', 3, N'05', N'NPCIT.VHPM/HD.05', 3, 1255, N'Hướng dẫnthực hiện vận hành CSDL DBTG SCADA', 1046, N'2023-11-01', 1),
+(N'NPCIT.VHPM/HD.', 3, N'05', N'NPCIT.VHPM/HD.05', 3, 1255, N'Hướng dẫn thực hiện vận hành CSDL DBTG SCADA', 1046, N'2023-11-01', 1),
 (N'NPCIT.VHPM/HD.', 3, N'06', N'NPCIT.VHPM/HD.06', 3, 1255, N'Hướng dãn thực hiện vận hành phần mềm IMIS 2', 1046, N'2023-11-01', 1),
 (N'NPCIT.VHPM/HD.', 3, N'07', N'NPCIT.VHPM/HD.07', 3, 1255, N'Hướng dẫn thực hiện vận hành CSDL DBTG BI', 1046, N'2023-11-01', 1),
 (N'NPCIT.VHPM/HD.', 3, N'08', N'NPCIT.VHPM/HD.08', 3, 1255, N'Hướng dẫn Vận hành DBTG DODEM', 1046, N'2023-11-01', 1),
