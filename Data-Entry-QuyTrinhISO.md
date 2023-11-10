@@ -96,32 +96,128 @@ INSERT INTO [Business_ISO].[dbo].[QuyTrinh_ISO]
 )
 VALUES
 (1, N'Quy định quản lý tài sản thông tin', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-27', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'211/QĐ-NPCIT ngày 27/3/2023'),
-
 (2, N'Quy trình xác định bối cảnh và đánh giá rủi ro', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-27', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'210/QĐ-NPCIT ngày 27/3/2023'),
-
 (3, N'Quy trình xây dựng chính sách và mục tiêu chất lượng', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2023-05-08', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'397/QĐ-NPCIT ngày 8/5/2023'),
-
 (4, N'Quy trình đánh giá nội bộ ANTT, CL, 5S', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2018-03-05', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'99/QĐ-NPCIT ngày 05/03/2018'),
-
 (5, N'Quy trình kiểm soát sự không phù hợp và khắc phục', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2018-03-05', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'98/QĐ-NPCIT ngày 05/03/2018'),
-
 (6, N'Quy trình họp xem xét của lãnh đạo về hệ thống an ninh thông tin, chất lượng, 5S', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2018-03-05', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'97/QĐ-NPCIT ngày 05/03/2018'),
-
 (7, N'Sổ tay chất lượng', N'NoiDung', 131036, NULL, 1, NULL, 1, 1255, NULL, 11, NULL, 1331, NULL, N'2023-05-18', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503', NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'429/QĐ-NPCIT ngày 18/5/2023'),
-
+--
 (8, N'Hướng dẫn trình tự,thủ tục thực hiện các dự án đầu tư trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1041, NULL, 1, NULL, 4, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-24', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
 , NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'93/QĐ-NPCIT ngày 24/2/2023'),
-
 (9, N'Hướng dẫn trình tự thực hiện công tác khảo sát, tư vấn thiết kế dự án trong phòng Tích hợp hệ thống và tự động hóa', N'NoiDung', 1044, NULL, 1, NULL, 4, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-22', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
 , NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'87/QĐ-NPCIT ngày 22/02/2023'),
-
 (10, N'Quy định chi tiêu nội bộ trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1015, NULL, 1, NULL, 5, 1255, NULL, 11, NULL, 1331, NULL, N'2022-08-12', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
 , NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'352/QĐ-NPCIT ngày 12/8/2022'),
+-- VP
+(11, N'Quy định tổ chức, quản lý hoạt động Cổng thông tin Điện tử Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1028, NULL, 1, NULL, 6, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-23', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'88/QĐ-NPCIT ngày 23/2/2023'),
+(12, N'Quy định quản lý xe ô tô trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1028, NULL, 1, NULL, 6, 1255, NULL, 11, NULL, 1331, NULL, N'2023-06-22', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'519/QĐ-NPCIT ngày 22/6/2023'),
+(13, N'Quy trình vận hành máy phát điện diesel trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1028, NULL, 1, NULL, 6, 1255, NULL, 11, NULL, 1331, NULL, NULL, N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, NULL),
+(14, N'Hướng dẫn bộ mẫu văn bản trong Công ty Công nghệ thông tin Điện lực miền Bắc ', N'NoiDung', 1028, NULL, 1, NULL, 6, 1255, NULL, 11, NULL, 1331, NULL, N'2022-08-19', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'386/QĐ-NPCIT ngày 19/08/2022'),
+(15, N'Hướng dẫn vận hành hệ thống báo cháy và chữa cháy tự động bằng khí trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1028, NULL, 1, NULL, 6, 1255, NULL, 11, NULL, 1331, NULL, N'2023-06-26', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'524/QĐ-NPCIT ngày 26/6/2023'),
+(16, N'Nội quy bảo vệ bí mật nhà nước trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1028, NULL, 1, NULL, 6, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-01', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'117/QĐ-NPCIT ngày 1/3/2023'),
+-- TCNS
+(17, N'Quy định phân phối tiền lương', N'NoiDung', 1026, NULL, 1, NULL, 7, 1255, NULL, 11, NULL, 1331, NULL, N'2023-07-14', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'576/QĐ-NPCIT ngày 14/7/2023'),
+(18, N'Quy định chức năng – nhiệm vụ các phòng/đơn vị trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1026, NULL, 1, NULL, 7, 1255, NULL, 11, NULL, 1331, NULL, NULL, N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, NULL),
+(19, N'Quy định Phân công nhiệm vụ, trách nhiệm của Ban giám đốc công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1026, NULL, 1, NULL, 7, 1255, NULL, 11, NULL, 1331, NULL, NULL, N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, NULL),
+(20, N'Quy trình tuyển dụng lao động trong Công ty CNTT Điện lực miền Bắc', N'NoiDung', 1026, NULL, 1, NULL, 7, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-03', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'104/QĐ-NPCIT ngày 3/3/2023'),
+(21, N'Quy trình chấm dứt hợp đồng lao động trong Công ty CNTT Điện lực miền Bắc', N'NoiDung', 1026, NULL, 1, NULL, 7, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-27', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'123/QĐ-NPCIT ngày 27/2/2023'),
+(22, N'Quy trình thực hiện công tác thi đua khen thưởng', N'NoiDung', 1026, NULL, 1, NULL, 7, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-08', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'159/QĐ-NPCIT ngày 8/3/2023'),
+(23, N'Hướng dẫn thực hiện công tác cán bộ', N'NoiDung', 1026, NULL, 1, NULL, 7, 1255, NULL, 11, NULL, 1331, NULL, N'2021-04-06', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'229/QĐ-NPCIT ngày 6/4/2021'),
+-- KHVT
+(24, N'Quy trình thực hiện các danh mục chi phí sử dụng nguồn vốn SXKD Điện', N'NoiDung', 1022, NULL, 1, NULL, 8, 1255, NULL, 11, NULL, 1331, NULL, N'2023-06-06', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'477/QĐ-NPCIT ngày 6/6/2023'),
+(25, N'Quy trình sản xuất kinh doanh dịch vụ khác trong  Công  ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1022, NULL, 1, NULL, 8, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-09', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'165/QĐ-NPCIT ngày 9/3/2023'),
+(26, N'Quy trình mua sắm sử dụng nguồn vốn SXKD Điện', N'NoiDung', 1022, NULL, 1, NULL, 8, 1255, NULL, 11, NULL, 1331, NULL, N'2023-06-13', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'495/QĐ-NPCIT ngày 13/6/2023'),
+(27, N'Hướng dẫn lập kế hoạch sản xuất kinh doanh và đầu tư xây dựng trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1022, NULL, 1, NULL, 8, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-22', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'85/QĐ-NPCIT ngày 22/2/2023'),
+-- QLDV
+(28, N'Quy trình quản lý danh mục và cam kết chất lượng dịch vụ CNTT trong công ty CNTT Điện lực miền Bắc', N'NoiDung', 1047, NULL, 1, NULL, 10, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-16', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'74/QĐ-NPCIT ngày 16/2/2023'),
+(29, N'Quy trình quản lý yêu cầu dịch vụ CNTT trong công ty CNTT Điện lực miền Bắc', N'NoiDung', 1047, NULL, 1, NULL, 10, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-16', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'78/QĐ-NPCIT ngày 16/2/2023'),
+(30, N'Quy trình quản lý tri thức dịch vụ CNTT trong công ty CNTT Điện lực miền Bắc', N'NoiDung', 1047, NULL, 1, NULL, 10, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-17', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'80/QĐ-NPCIT ngày 17/2/2023'),
+(31, N'Quy trình quản lý sự cố dịch vụ CNTT', N'NoiDung', 1047, NULL, 1, NULL, 10, 1255, NULL, 11, NULL, 1331, NULL, N'2023-05-17', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'424/QĐ-NPCIT ngày 17/5/2023'),
+(32, N'Quy trình triển khai dịch vụ phần mềm trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1047, NULL, 1, NULL, 10, 1255, NULL, 11, NULL, 1331, NULL, N'2023-05-24', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'442/QĐ-NPCIT ngày 24/5/2023'),
+(33, N'Quy trình quản lý thay đổi dịch vụ CNTT', N'NoiDung', 1047, NULL, 1, NULL, 10, 1255, NULL, 11, NULL, 1331, NULL, N'2021-08-23', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'596/QĐ-NPCIT ngày 23/8/2021'),
+(34, N'Quy trình vận hành phối hợp đấu nối đường truyền hệ thống thanh toán tiền điện', N'NoiDung', 1047, NULL, 1, NULL, 10, 1255, NULL, 11, NULL, 1331, NULL, N'2020-12-16', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'918/QĐ-NPCIT ngày 16/12/2020'),
+(35, N'Quy trình thực hiện công tác hỗ trợ trực tiếp và bảo trì trong hợp đồng cung cấp dịch vụ CNTT ký với các đơn vị thành viên EVNNPC trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1047, NULL, 1, NULL, 10, 1255, NULL, 11, NULL, 1331, NULL, N'2023-06-07', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'481/QĐ-NPCIT ngày 7/6/2023'),
+-- CNPM
+(36, N'Quy trình kiểm thử tính năng phần mềm của phòng CNPM trong Công ty CNTT Điện lực miền Bắc', N'NoiDung', 1048, NULL, 1, NULL, 9, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-24', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'97/QĐ-NPCIT ngày 24/2/2023'),
+(37, N'Quy trình phát triển bản vá lỗi phần mềm của phòng CNPM trong Công ty CNTT Điện lực miền Bắc', N'NoiDung', 1048, NULL, 1, NULL, 9, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-24', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'98/QĐ-NPCIT ngày 24/2/2023'),
+(38, N'Quy trình tiếp nhận và quản lý mã nguồn phần mềm của phòng CNPM trong Công ty CNTT Điện lực miền Bắc', N'NoiDung', 1048, NULL, 1, NULL, 9, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-24', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'101/QĐ-NPCIT ngày 24/2/2023'),
+-- VHPM
+-- 39 -> 73
+-- VHHT
+(74, N'Quy định trực vận hành hạ tầng kỹ thuật VT&CNTT', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-23', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'90/QĐ-NPCIT ngày 23/02/2023'),
+(75, N'Quy định bảo trì hạ tầng kỹ thuật viễn thông và công nghệ thông tin', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-01', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'115/QĐ-NPCIT ngày 1/3/2023'),
+(76, N'Quy trình điều hành xử lý sự cố hạ tầng kỹ thuật VT&CNTT', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-23', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'91/QĐ-NPCIT ngày 23/02/2023'),
+(77, N'Hướng dẫn thực hiện bảo trì thiết bị truyền dẫn SDH/DWDM', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-04-24', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'355/QĐ-NPCIT ngày 24/4/2023'),
+(78, N'Hướng dẫn bảo trì thiết bị Switch, Router', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-21', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'198/QĐ-NPCIT ngày 21/3/2023'),
+(79, N'Hướng dẫn bảo trì thiết bị máy chủ và lưu trữ', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-28', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'221/QĐ-NPCIT ngày 28/3/2023'),
+(80, N'Hướng dẫn bảo trì thiết bị bảo mật', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-28', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'226QĐ-NPCIT ngày 28/3/2023'),
+(81, N'Hướng dẫn bảo trì hệ thống hội nghị truyền hình', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-05-05', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'390/QĐ-NPCIT ngày 5/5/2023'),
+(82, N'Hướng dẫn bảo trì hạ tầng kỹ thuật phòng máy', N'NoiDung', 1045, NULL, 1, NULL, 13, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-31', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'254/QĐ-NPCIT ngày 31/3/2023'),
+-- CNHN
+(83, N'Hướng dẫn quản lý vận hành và xử lý sự cố hệ thống cáp quang trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1029, NULL, 1, NULL, 14, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-10', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'54/QĐ-NPCIT ngày 10/2/2023'),
+(84, N'Hướng dẫn bảo trì, bảo dưỡng máy hàn, máy đo cáp quang trong Công ty Công nghệ thông tin Điện lực miền Bắc', N'NoiDung', 1029, NULL, 1, NULL, 14, 1255, NULL, 11, NULL, 1331, NULL, N'2023-02-01', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'28/QĐ-NPCIT ngày 01/2/2023'),
+-- CNHN
+(85, N'Hướng dẫn quản lý, vận hành các hệ thống phần mềm thu thập dữ liệu công tơ điện tử 3 pha', N'NoiDung', 1029, NULL, 1, NULL, 15, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-10', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'170/QĐ-NPCIT ngày 10/3/2023'),
+(86, N'Hướng dẫn lắp đặt, kiểm tra xử lý tại hiện trường cho công tác triển khai, vận hành các điểm đo thu thập dữ liệu công tơ điện tử', N'NoiDung', 1029, NULL, 1, NULL, 15, 1255, NULL, 11, NULL, 1331, NULL, N'2023-03-10', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'171/QĐ-NPCIT ngày 10/3/2023'),
+-- ATTT
+(87, N'Quy định tổ chức an ninh nội bộ', N'NoiDung', 1042, NULL, 1, NULL, 16, 1255, NULL, 11, NULL, 1331, NULL, N'', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'351/QĐ-NPCIT ngày 21/4/2023'),
+(88, N'Quy trình vận hành hệ thống tài khoản đặc quyền', N'NoiDung', 1042, NULL, 1, NULL, 16, 1255, NULL, 11, NULL, 1331, NULL, N'', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'175/QĐ-NPCIT ngày 14/3/2023'),
+(89, N'Quy trình phối hợp khắc phục lỗ hổng bảo mật', N'NoiDung', 1042, NULL, 1, NULL, 16, 1255, NULL, 11, NULL, 1331, NULL, N'', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'176/QĐ-NPCIT ngày 14/3/2023'),
+(90, N'Quy trình phối hợp giám sát an toàn thông tin trong NPCIT', N'NoiDung', 1042, NULL, 1, NULL, 16, 1255, NULL, 11, NULL, 1331, NULL, N'', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'511/QĐ-NPCIT ngày 20/6/2023'),
+(91, N'Quy trình phối hợp Xử lý an toàn thông tin trong NPCIT', N'NoiDung', 1042, NULL, 1, NULL, 16, 1255, NULL, 11, NULL, 1331, NULL, N'', N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+, NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'510/QĐ-NPCIT ngày 19/6/2023')
+
 
 
 
 -- mau
-([Ma_QuyTrinh], N'ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd', N'NoiDung', [DonViBanHanh], [NgayHetHieuLuc], 1, NULL, [LinhVuc], 1255, [NgayTao], 11, [NgayPheDuyet], 1331, [NgayHieuLuc], [NgayBanHanh], N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
+([Ma_QuyTrinh], N'ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd', N'NoiDung', [DonViBanHanh], NULL, 1, NULL, [LinhVuc], 1255, NULL, 11, NULL, 1331, NULL, [NgayBanHanh], N'132,1029,1041,1022,1026,1028,1047,1048,1046,1042,1015,1045,1044,131035,130503'
 , NULL, NULL, NULL, 7, NULL, NULL, NULL, 0, NULL, NULL, N'VanBanBanHanh'),
 
 
