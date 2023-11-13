@@ -56,6 +56,34 @@ OR MA_DVIQLY LIKE N'ATTT'
 
 </details>
 
+<details>
+<summary>Them SD1 SD2</summary>
+
+```sql
+USE [Business_ISO]
+
+INSERT INTO [Business_ISO].[dbo].[Log_TrangThaiISO]
+(
+[Id_ISO]
+,[TrangThai]
+,[ThaoTac]
+,[NgayCapNhat]
+,[NguoiThaoTac]
+,[Ghi_Chu]
+)
+VALUES
+(10, 11, 11, N'2022-11-10' , 1255, NULL),
+(10, 11, 11, N'2023-10-06' , 1255, NULL),
+(23, 11, 11, N'2021-04-27' , 1255, NULL),
+(59, 11, 11, N'2023-09-08' , 1255, NULL),
+(83, 11, 11, N'2023-08-09' , 1255, NULL),
+(87, 11, 11, N'2023-08-14' , 1255, NULL),
+(88, 11, 11, N'2023-08-11' , 1255, NULL)
+```
+
+
+</details>
+
 ## Core queries in [Business_ISO].[dbo].[QuyTrinh_ISO]
 
 <details>
