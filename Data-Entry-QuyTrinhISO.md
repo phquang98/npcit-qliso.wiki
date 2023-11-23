@@ -446,6 +446,31 @@ BEGIN
 END
 ```
 
+```sql
+-- cach thong minh hon
+USE [Business_ISO]
+
+-- liet ke bang ox cko
+-- commend/uncommend tung dong de chay
+DECLARE @IdISO INT = 6969, @PhamViApDungThucHien NVARCHAR(250) = N'1028, 1026, 1022, 1041, 1015, 1044, 1042, 1047, 1048, 1046, 1045, 1029'
+
+-- voi moi dong, tao bang tmp chua 2 col, col 1 luon fix - chua cai id cua QuyTrinhISO, col 2 la tat ca phong ban co chu TH hoac PH
+DECLARE @PhamViApDungByRow TABLE (Id_ISO INT, Id_DonVi INT)
+INSERT INTO @PhamViApDungByRow (Id_ISO, Id_DonVi)
+SELECT @IdISO AS Id, value FROM string_split(@PhamViApDungThucHien, N',')
+
+--SELECT * FROM @PhamViApDungByRow
+
+--SELECT * FROM [Business_ISO].[dbo].[DonVi_ApDung_ISO]
+--WHERE Id_ISO = 6969
+
+-- insert vao bang chinh
+INSERT INTO [Business_ISO].[dbo].[DonVi_ApDung_ISO] 
+(Id_ISO, Id_DonVi, NgayApDung, NguoiThaoTac)
+SELECT Id_ISO, Id_DonVi, NULL AS NgayApDung, NULL AS NguoiThaoTac
+FROM @PhamViApDungByRow
+```
+
 </details>
 
 <details>
